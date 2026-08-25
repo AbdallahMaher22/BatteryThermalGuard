@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Battery &amp; Thermal Guard</string>
+    <string name="monitor_notification_title">مراقبة البطارية والحرارة تعمل</string>
+    <string name="monitor_notification_text">جاري تتبع الحرارة والبطارية في الخلفية بأقل استهلاك ممكن</string>
+</resources>
